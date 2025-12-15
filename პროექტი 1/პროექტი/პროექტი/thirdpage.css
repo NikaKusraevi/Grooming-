@@ -1,0 +1,619 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body{
+    background-color: skyblue;
+}
+
+
+
+header{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    position: relative;
+    
+}
+
+.ponto-pet{
+    color: #1A4E8D;
+    font-size: 1.6rem;
+    font-weight: 600;
+
+}
+
+.ponto-logo-satauri{
+    margin-left: 5%;
+   
+}
+
+
+.ponto-logo-satauri2{
+    display: flex;
+    margin-left: 3%;
+    
+
+    
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+margin-right: 3%;
+
+
+   
+}
+
+
+a{
+    text-decoration: none;
+    list-style: none;
+}
+
+.home2{
+     border:#1A4E8D solid 1px;
+    border-radius: 15px;
+    padding: 5px 35px 5px 35px;
+    background-color: darkblue;
+    color: white;
+}
+
+li{
+    list-style: none;
+    font-size: 1rem;
+    
+}
+
+.nav-a{
+    border: skyblue solid 1px;
+     border-radius: 10px;
+    padding: 5px 30px 5px 30px;
+}
+
+.nav-a:hover{
+      border:#1A4E8D solid 1px;
+    
+    background-color: darkblue;
+    color: white;
+    transition: 0.5s;
+}
+
+.log-in:hover{
+color: grey;
+}
+
+.ponto-pet2{
+    text-decoration: none;
+    font-size: 1.7rem;
+    color:#1A4E8D ;
+}
+
+.svg-link{
+    text-decoration: none;
+}
+
+
+.about-us{
+    color: #1A4E8D;
+    margin-left: 5%;
+    font-size: 1.4rem;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+.at-ponto{
+    color: #1A4E8D;
+    margin-left: 5%;
+    font-size: 2.7rem;
+    width: 20rem;
+    margin-top: 0.8rem;
+    font-weight: 650;
+}
+
+.ph1{
+    width: 100%;
+    margin-top: 1rem;
+}
+
+
+.our-story{
+    color: #1A4E8D;
+    margin-left: 5%;
+    font-size: 1.4rem;
+    margin-top: 1rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.big-text{
+    color: #1A4E8D;
+    margin-left: 5%;
+    width: 90%;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+    width: 20rem;
+}
+
+
+.konteineri{
+    background-color: #1A4E8D;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+.meet-team{
+    color: white;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.kont-ph{
+    width: 80%;
+    border-radius: 8px;
+}
+
+.names{
+    color: white;
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.groomer{
+   color: white;
+    margin-top: 1rem;
+    font-weight: 500; 
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+}
+
+
+footer{
+margin-top: 2rem;
+background-color: white;
+}
+
+.ponto-logo-satauri2{
+    margin-left: 1rem;
+}
+
+.adress{
+    color:#1A4E8D ;
+   font-size: 1.2rem;
+   margin-bottom: 1rem;
+}
+
+.terry-500{
+ color:#1A4E8D ;
+    width: 15rem;
+    margin-bottom: 2rem;
+}
+
+
+.footer-adress{
+     color:#1A4E8D ;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    
+}
+
+.info{
+    display: block;
+    text-decoration: none;
+    color: #1A4E8D;
+}
+
+.social{
+    text-decoration: none;
+    font-size: 1.1rem;
+    display: block;
+    color: #1A4E8D;
+}
+
+.socials{
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+}
+
+.message-icon{
+    padding: 10px;
+    border-radius: 50%;
+    border:1px solid darkblue  ;
+    background-color: white;
+    position: fixed;
+    bottom: 9%;
+    left: 3%;
+}
+
+.last-last{
+    border-top: 1px solid black;
+    margin-top: 1rem;
+    width: 90%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 1rem;
+}
+
+.last-p{
+    width: 16rem;
+    text-align: center;
+    display: inline;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+
+
+.logo-box{
+    display: none;
+}
+
+
+
+.burger {
+  width: 30px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  margin-right: 10%;
+}
+
+.burger span {
+  width: 100%;
+  height: 4px;
+  background-color: #1A4E8D;
+  border-radius: 2px;
+}
+
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;       
+  width: 100%;
+  height: 100vh;
+  background-color: #ACD5DE;
+  transition: 0.4s ease;
+  z-index: 10;
+}
+
+.mobile-menu.open {
+  right: 0;      
+}
+
+.logg{
+
+    margin-left: 110px;
+    
+}
+
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  margin-right: 10%;
+}
+
+.login-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1A4E8D;
+  font-size: 1.1rem;
+  font-weight: 150;
+  
+}
+
+.login-icon {
+  width: 30px;
+}
+
+
+.close-btn {
+  font-size: 2rem;
+  color: #1A4E8D;
+  cursor: pointer;
+}
+
+.menu-links {
+  list-style: none;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.active{
+    display: flex;
+    font-size: 20px;
+    color: white;
+  
+    
+}
+
+.menu-links li {
+  padding: 1.3rem;
+  font-size: 1.4rem;
+  color: #1A4E8D;
+  text-align: center;
+  border-bottom: 1px solid #9bcad4;
+  
+}
+
+.menu-links li.active {
+  background-color: #1A4E8D;
+  color: white;
+}
+
+
+
+
+
+.arrow-up{
+    position: fixed;
+bottom: 9%;
+right: 3%;
+transform: translate(0, 10px);
+z-index: 3;
+cursor: pointer;
+padding: 10px;
+border-radius: 50%;
+z-index: 3;
+background-color: white;
+color: #1A4E8D;
+border: #1A4E8D 1px solid;
+}
+
+
+
+@media (min-width: 1440px) {
+  .burger {
+    display: none;
+  }
+  .mobile-menu {
+    display: none;
+  }
+}
+
+@media screen and (min-width:1440px) {
+    .ponto-logo-satauri{
+        display: none;
+        
+    }
+
+    .message-icon{
+        display: none;
+    }
+
+.about-us{
+    font-size: 2rem;
+    margin-top: 6rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+
+
+.ponto-logo-satauri2{
+    margin-left: 4rem;
+}
+
+.at-ponto{
+    font-size: 5rem;
+    width: 65%;
+}
+
+.ph1{
+    width: 33%;
+    height: 35rem;
+    margin-right: 5%;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+.ph-bigtxt{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    margin-left: 3rem;
+}
+
+.big-txts{
+    display: flex;
+    flex-direction: column;
+}
+
+.big-text{
+   width: 36rem;
+
+}
+
+.arrow-up{
+    display: none;
+}
+
+.our-story{
+    font-size: 2rem;
+    margin-top: 4rem;
+}
+
+
+.meet-team{
+    font-size: 5rem;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.kont-groomers{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.konteineri{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kont-txts{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.for-direction{
+    display: flex;
+    gap: 130px;
+    
+}
+
+.kont-ph{
+    width: 15rem;
+}
+
+.names{
+    font-size: 1.9rem;
+    margin-top: 2rem;
+}
+
+.groomer{
+    font-size: 1.3rem;
+}
+
+.lets{
+    border: 1px solid #d1f6ff ;
+    background-color: #d1f6ff;
+    color: #1A4E8D;
+font-size: 1.3rem;
+padding: 10px 40px 10px 40px;
+border-radius: 10px;
+position: fixed;
+bottom: 5%;
+right: 3%;
+transform: translate(0, 10px);
+z-index: 3;
+cursor: pointer;
+font-weight: 700;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-top: 2rem;
+}
+
+.footer-adress{
+    display: flex;
+    flex-direction: row;
+}
+
+.contact-info{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-adress{
+    gap: 150px;
+}
+
+.ponto-pet{
+    margin-top: 1rem;
+    
+}
+
+svg{
+    margin-left: 2rem;
+}
+.adress-500{
+    margin-left: 70px;
+}
+
+.socials{
+    font-size: 1.1rem;
+    margin-top: -0.3rem;
+}
+
+.last-last{
+    /* width: 95%; */
+
+        width: 95%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 2rem;
+    
+}
+
+.last-p{
+    width: 100%;
+    color:#1A4E8D ;
+    margin-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.follow-us:hover{
+    transition: 1s;
+    background-color: skyblue;
+}
+
+
+
+}
+
+
+@media screen and (max-width:1440px) {
+    .ponto-logo-satauri2{
+        display: none;
+    }
+
+    ul{
+        display: none;
+    }
+
+    .lets{
+        display: none;
+    }
+
+    .kont-txts{
+        display: flex;
+flex-direction: column;
+        align-items: center;
+    }
+
+    .names{
+        margin-top: 1rem;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1439px) {
+    html{
+        zoom: 140%;
+    }
+}

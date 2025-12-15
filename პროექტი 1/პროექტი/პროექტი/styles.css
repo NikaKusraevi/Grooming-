@@ -1,0 +1,803 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+
+
+header{
+    
+    height: 100px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0px 30px;
+}
+
+
+.ponto-logo-satauri{
+    display: flex;
+   
+   
+    
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+
+
+   
+}
+
+
+a{
+    text-decoration: none;
+    list-style: none;
+}
+
+.home{
+     border:#1A4E8D solid 1px;
+    border-radius: 15px;
+    padding: 5px 35px 5px 35px;
+    background-color: darkblue;
+    color: white;
+}
+
+li{
+    list-style: none;
+    font-size: 1rem;
+    
+}
+
+.nav-a{
+    border: skyblue solid 1px;
+     border-radius: 10px;
+    padding: 5px 30px 5px 30px;
+}
+
+.nav-a:hover{
+      border:#1A4E8D solid 1px;
+    
+    background-color: darkblue;
+    color: white;
+    transition: 0.5s;
+}
+
+.log-in:hover{
+color: grey;
+}
+
+.ponto-pet{
+    text-decoration: none;
+    font-size: 1.7rem;
+    color:#1A4E8D ;
+    
+}
+
+.svg-link{
+    text-decoration: none;
+}
+
+.img1{
+    width: 90%;
+}
+
+.photo1-text{
+    background-color: skyblue;
+    padding-top: 1.5rem;
+    width: 100%;
+    
+}
+
+.what-our{
+    margin-bottom: 2rem;
+}
+
+.after768px{
+    background-color: skyblue;
+    padding-top: 1.5rem;
+    width: 100%;
+    z-index: 1;
+    height: 40rem;
+}
+
+.the-best-aft768{
+    font-size: 5rem;
+    color: #1A4E8D;
+    width: 27rem;
+    margin-left: 2rem;
+}
+
+.for-paw-aft768{
+    font-size: 2rem;
+    color: #1A4E8D;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.img1-aft768{
+  
+    width: 70%;
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: -400px;
+    z-index: 2;
+
+
+    
+}
+
+.for-paw{
+    margin-left: 6%;
+    font-size: 1.5rem;
+    color: #1A4E8D;
+    
+}
+
+.the-best{
+    color:  #1A4E8D;
+    width: 10.8rem;
+    margin-left: 6%;
+}
+
+
+.ramod-svg{
+display: flex;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+gap: 1rem;
+}
+
+.second-page-p{
+color:  #1A4E8D;
+}
+
+.book{
+    background-color:#1A4E8D ;
+    color: white;
+    border: #1A4E8D 1px ;
+    border-radius:20px ;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.your-pet{
+    color:  #1A4E8D;
+    font: 1.5rem;
+    text-align: center;
+    width: 17rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.img2{
+    width: 95%;
+    height: 40%;
+    margin-top: 2rem;
+}
+
+main{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.mesame-naw{
+    background-color: #ACD5DE;
+    width: 100%;
+    margin-top: 1rem;
+height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.what-our{
+    color:  #1A4E8D;
+    font-size: 1.3rem;
+    text-align: center;
+    width: 10rem;
+    padding-top: 1rem;
+}
+
+.foto-kont{
+    background-color: white;
+    width: 100%;
+    height: 18rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.img4-kont{
+     background-color: white;
+    width: 100%;
+    height: 18rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.foto-kont1{
+     background-color: white;
+    width: 90%;
+    height: 18rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.img-3{
+    margin-left: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+    
+}
+
+.testimonials{
+    color:  #1A4E8D;
+    font-size: 1.2rem;
+    width: 16rem;
+    margin-left: 2rem;
+    margin-bottom: 2.5rem;
+
+    font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.kont-p{
+    margin-left: 2rem;
+    color:  #1A4E8D;
+}
+
+.meotxe-naw{
+    background-color: #1A4E8D;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.see-all{
+font-size: 1.8rem;
+width: 9rem;
+text-align: center;
+margin-top: 1.5rem;
+margin-bottom: 1rem;
+color: white;
+}
+
+.follow-us{
+    background-color: white;
+    color:#1A4E8D ;
+    padding: 7px 25px ;
+    border-radius: 20px;
+    font-size: 1rem;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.fotoebi{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.meotxe-naw-fotos{
+    width: 90%;
+    height: 20rem;
+    padding-bottom: 2.5rem;
+}
+
+footer{
+margin-top: 2rem;
+
+
+
+}
+
+.ponto-logo-satauri{
+    margin-bottom: 1rem;
+   
+}
+
+.adress{
+    color:#1A4E8D ;
+   font-size: 1.2rem;
+   margin-bottom: 1rem;
+}
+
+.terry-500{
+ color:#1A4E8D ;
+    width: 15rem;
+    margin-bottom: 2rem;
+}
+
+
+.footer-adress{
+     color:#1A4E8D ;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    
+}
+
+.info{
+    display: block;
+    text-decoration: none;
+    color: #1A4E8D;
+}
+
+.social{
+    text-decoration: none;
+    font-size: 1.1rem;
+    display: block;
+    color: #1A4E8D;
+}
+
+.socials{
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+}
+
+.message-icon{
+    padding: 10px;
+    border-radius: 50%;
+    border:1px solid darkblue  ;
+    background-color: white;
+    position: fixed;
+    bottom: 9%;
+    left: 3%;
+}
+
+.last-last{
+    border-top: 1px solid black;
+    margin-top: 1rem;
+    width: 90%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 1rem;
+}
+
+.last-p{
+    width: 16rem;
+    text-align: center;
+    display: inline;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+
+
+
+
+
+
+.burger {
+  width: 30px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  margin-right: 10%;
+}
+
+.burger span {
+  width: 100%;
+  height: 4px;
+  background-color: #1A4E8D;
+  border-radius: 2px;
+}
+
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;   
+  width: 100%;
+  height: 100vh;
+  background-color: #ACD5DE;
+  transition: 0.4s ease;
+  z-index: 10;
+}
+
+.mobile-menu.open {
+  right: 0;        
+}
+
+.logg{
+
+    margin-left: 110px;
+    
+}
+
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  margin-right: 10%;
+}
+
+.login-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1A4E8D;
+  font-size: 1.1rem;
+  font-weight: 150;
+  
+}
+
+.login-icon {
+  width: 30px;
+}
+
+
+.close-btn {
+  font-size: 2rem;
+  color: #1A4E8D;
+  cursor: pointer;
+}
+
+
+.menu-links {
+  list-style: none;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.active{
+    display: flex;
+    font-size: 20px;
+    color: white;
+  
+    
+}
+
+.menu-links li {
+  padding: 1.3rem;
+  font-size: 1.4rem;
+  color: #1A4E8D;
+  text-align: center;
+  border-bottom: 1px solid #9bcad4;
+  
+}
+
+.menu-links li.active {
+  background-color: #1A4E8D;
+  color: white;
+}
+
+
+.lets{
+    border: 1px solid #d1f6ff ;
+    background-color: #d1f6ff;
+    color: #1A4E8D;
+font-size: 1.3rem;
+padding: 10px 40px 10px 40px;
+border-radius: 10px;
+position: fixed;
+bottom: 5%;
+right: 3%;
+transform: translate(0, 10px);
+z-index: 3;
+cursor: pointer;
+}
+
+
+.arrow-up{
+    position: fixed;
+bottom: 9%;
+right: 3%;
+transform: translate(0, 10px);
+z-index: 3;
+cursor: pointer;
+padding: 10px;
+border-radius: 50%;
+z-index: 3;
+background-color: white;
+color: #1A4E8D;
+border: #1A4E8D 1px solid;
+}
+
+
+.images{
+    width: 100%;
+    height: 20rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.images-img{
+width: 18%;
+height: 11rem;
+border-radius: 10px;
+}
+
+
+@media (min-width: 1439px) {
+  .burger {
+    display: none;
+  }
+  .mobile-menu {
+    display: none;
+  }
+}
+
+@media screen and (min-width:1440px) {
+    body{
+        width: 100%;
+
+    }
+.photo1-text{
+    width: 100%;
+}
+
+header{
+    background-color: skyblue;
+}
+
+.photo1-text{
+display: none;
+
+}
+
+
+.message-icon{
+    display: none;
+}
+
+.your-pet{
+    font-size: 4rem;
+    width: 34rem;
+    margin-top: 3rem;
+}
+
+.ramod-svg{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 33rem;
+}
+
+
+.arrow-up{
+    display: none;
+}
+
+.book{
+    font-size: 1.2rem;
+    margin-top: 3rem;
+}
+
+.img2{
+        display: none;
+    }
+
+.what-our{
+    font-size: 4rem;
+    width: 30rem;
+    margin-top: 3rem;
+    margin-bottom: 4rem;
+    
+}
+
+.foto-kont{
+    width: 20rem;
+    height: 22rem;
+
+    animation: slidedown 1s ease forwards;
+}
+
+@keyframes slidedown  {
+    from{
+        transform: translateY(150px);
+        opacity: 0;
+
+    }
+
+    to{
+transform: translateY(0);
+opacity: 1;
+    }
+}
+
+
+.img-3{
+    margin-left: 1.5rem;
+}
+
+.testimonials{
+    font-size: 1.3rem;
+    margin-left: 1.5rem;
+}
+
+.kont-p{
+    margin-left: 1.5rem;
+    font-size: 1.5rem;
+    padding-top: 3rem;
+}
+
+.mesame-naw-kont{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 50px;
+    height: 40rem;
+}
+
+.img4-kont{width: 20rem;
+    height: 22rem;
+    margin-top: 5rem;
+
+    animation:  slidedown 1s ease forwards;
+}
+
+.your-pet{
+    animation: your-pet 0.5s ease forwards;
+}
+
+@keyframes your-pet  {
+    from{
+        transform: translateY(150px);
+        opacity: 0;
+
+    }
+
+    to{
+transform: translateY(0);
+opacity: 1;
+    }
+}
+
+.book{
+    animation: your-pet 0.5s ease forwards;
+}
+
+.images-img:hover{
+    transition: 1s;
+    transform: scale(1.1) ;
+}
+
+.see-all{
+    font-size: 5rem;
+    width: 50rem;
+    color: white;
+    margin-top: 5rem;
+}
+
+.follow-us{
+font-size: 1.1rem;
+}
+
+.fotoebi{
+    display: flex;
+    flex-direction: row;
+    margin: 4rem;
+}
+
+.meotxe-naw-fotos{
+    width: 280px;
+    height: 350px;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+
+
+
+.footer-adress{
+    display: flex;
+    flex-direction: row;
+}
+
+.contact-info{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-adress{
+    gap: 150px;
+}
+
+.ponto-pet{
+    margin-top: 1rem;
+    
+}
+
+.adress-500{
+    margin-left: 70px;
+}
+
+.socials{
+    font-size: 1.1rem;
+    margin-top: -0.3rem;
+}
+
+.last-last{
+    /* width: 95%; */
+
+        width: 95%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 2rem;
+    
+}
+
+.last-p{
+    width: 100%;
+    color:#1A4E8D ;
+    margin-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.follow-us:hover{
+    transition: 1s;
+    background-color: skyblue;
+}
+
+
+}
+
+
+@media screen and (max-width:1439px) {
+    .after768px{
+        display: none;
+    }
+
+    ul{
+        display: none;
+    }
+
+    .lets{
+        display: none;
+    }
+
+    .images{
+        display: none;
+    }
+
+    .img1-aft768{
+        display: none;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:1439px) {
+    html{
+        zoom: 140%;
+    }
+}
+
+
